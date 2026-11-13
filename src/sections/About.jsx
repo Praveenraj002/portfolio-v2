@@ -1,4 +1,5 @@
 import Reveal from "../components/Reveal";
+import AwsCertification from "../assets/Images/aws-certified.png";
 
 const About = () => {
   return (
@@ -30,6 +31,16 @@ const About = () => {
             <div>
               <p className="meta-label">Other interests</p>
               <p>Finance, photography, and reading</p>
+            </div>
+          </div>
+          <div className="certification-card">
+            <div className="certification-copy">
+              <p className="meta-label">Certifications</p>
+              <h3>AWS Generative AI Developer - Professional</h3>
+              <p>2026</p>
+            </div>
+            <div className="certification-art">
+              <img src={AwsCertification} alt="AWS Certified badge" />
             </div>
           </div>
         </div>
