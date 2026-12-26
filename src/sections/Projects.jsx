@@ -24,9 +24,8 @@ const ProjectAction = ({ project }) => project.private ? (
   </span>
 );
 
-const ProjectRow = ({ project, index }) => (
-  <Reveal as="article" className="project-row" delay={(index % INITIAL_PROJECT_COUNT) * 80}>
-    <p className="project-index">{String(index + 1).padStart(2, "0")}</p>
+const ProjectCard = ({ project, index }) => (
+  <Reveal as="article" className="project-card" delay={(index % INITIAL_PROJECT_COUNT) * 80}>
     <div className="project-main">
       <div className="project-heading">
         <h3>{project.projectName}</h3>
@@ -53,13 +52,14 @@ const ProjectsSection = () => {
   return (
     <section className="section projects" id="projects">
       <div className="section-inner">
-        <Reveal className="section-heading">
-          <p className="eyebrow">01 / Projects</p>
+        <Reveal className="section-title">
           <h2>Selected work</h2>
           <p>Production systems across agentic AI, enterprise data, and full-stack products.</p>
         </Reveal>
-        <div className="project-list" id="project-list">
-          {initialProjects.map((project, index) => <ProjectRow key={project.projectName} project={project} index={index} />)}
+        <div id="project-list">
+          <div className="project-grid">
+            {initialProjects.map((project, index) => <ProjectCard key={project.projectName} project={project} index={index} />)}
+          </div>
           <AnimatePresence initial={false}>
             {showAll && (
               <motion.div
@@ -72,13 +72,11 @@ const ProjectsSection = () => {
                 aria-hidden={!showAll}
                 inert={!showAll}
               >
-                {additionalProjects.map((project, index) => (
-                  <ProjectRow
-                    key={project.projectName}
-                    project={project}
-                    index={index + INITIAL_PROJECT_COUNT}
-                  />
-                ))}
+                <div className="project-grid project-grid-more">
+                  {additionalProjects.map((project, index) => (
+                    <ProjectCard key={project.projectName} project={project} index={index} />
+                  ))}
+                </div>
               </motion.div>
             )}
           </AnimatePresence>
