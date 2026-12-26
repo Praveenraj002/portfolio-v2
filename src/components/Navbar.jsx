@@ -47,18 +47,18 @@ const Navbar = () => {
         <div className="nav-inner">
           <a className="nav-logo" href="#top" aria-label="Praveen Raj home">
             <img src={BrandLogo} alt="" />
-            {/* <span>praveee.</span> */}
           </a>
+          <nav className="nav-links" aria-label="Primary navigation">
+            {links.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
+            <a href={ResumePdf} target="_blank" rel="noreferrer">Resume</a>
+          </nav>
           <div className="nav-actions">
-            <nav className="nav-links" aria-label="Primary navigation">
-              {links.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
-              <a href={ResumePdf} target="_blank" rel="noreferrer">Resume</a>
-            </nav>
-            <button className={"nav-toggle " + (isOpen ? "open" : "")} type="button" aria-label="Toggle navigation menu" aria-expanded={isOpen} aria-controls="mobile-nav" onClick={() => setIsOpen((open) => !open)}><span /><span /><span /></button>
-          </div>
             <button className="theme-toggle" type="button" aria-label={`Switch to ${nextTheme} mode`} title={`Switch to ${nextTheme} mode`} onClick={toggleTheme}>
               <Icon name={theme === "light" ? "dark_mode" : "light_mode"} />
             </button>
+            <a className="button button-primary nav-cta" href="#contact">Say hello</a>
+            <button className={"nav-toggle " + (isOpen ? "open" : "")} type="button" aria-label="Toggle navigation menu" aria-expanded={isOpen} aria-controls="mobile-nav" onClick={() => setIsOpen((open) => !open)}><span /><span /><span /></button>
+          </div>
         </div>
         <nav id="mobile-nav" className={"nav-mobile " + (isOpen ? "open" : "")} aria-label="Mobile navigation" aria-hidden={!isOpen} inert={!isOpen}>
           {links.map(([label, href]) => <a key={href} href={href} onClick={closeMenu}>{label}</a>)}
