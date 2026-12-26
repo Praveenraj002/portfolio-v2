@@ -6,14 +6,12 @@ import Experience from "./sections/Experience";
 import About from "./sections/About";
 import Contact from "./sections/Contact";
 import Footer from "./sections/Footer";
-import AmbientField from "./components/AmbientField";
 import { MotionConfig } from "framer-motion";
 
 function App() {
   return (
     <MotionConfig reducedMotion="user">
       <div className="app-shell">
-      <AmbientField />
       <div id="top" />
       <Navbar />
       <main>
