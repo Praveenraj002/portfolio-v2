@@ -11,7 +11,7 @@ const competencies = [
   "Generative AI solutions",
   "Knowledge Engineering",
   "Data Quality Engineering",
-  "Model serving and deloyment",
+  "Model serving and deployment",
   "Backend Engineering",
 ];
 

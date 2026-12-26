@@ -4,12 +4,21 @@ import Reveal from "../components/Reveal";
 import Icon from "../components/Icon";
 
 const VISITOR_NAME_KEY = "portfolio-visitor-name";
+const NAME_PROMPT_DISMISSED_KEY = "portfolio-name-prompt-dismissed";
 
 const getStoredVisitorName = () => {
   try {
     return window.localStorage.getItem(VISITOR_NAME_KEY)?.trim() || "";
   } catch {
     return "";
+  }
+};
+
+const isNamePromptDismissed = () => {
+  try {
+    return window.localStorage.getItem(NAME_PROMPT_DISMISSED_KEY) === "true";
+  } catch {
+    return false;
   }
 };
 
@@ -49,7 +58,7 @@ const Hero = () => {
   };
 
   useEffect(() => {
-    if (visitorName) return;
+    if (visitorName || isNamePromptDismissed()) return;
 
     const promptTimer = window.setTimeout(() => {
       openNameDialog();
@@ -59,6 +68,16 @@ const Hero = () => {
   }, [visitorName]);
 
   const closeNameDialog = () => setIsDialogOpen(false);
+
+  // Runs however the dialog closes (Skip, Escape or Continue), so it only prompts once.
+  const handleDialogClose = () => {
+    setIsDialogOpen(false);
+    try {
+      window.localStorage.setItem(NAME_PROMPT_DISMISSED_KEY, "true");
+    } catch {
+      // Without storage the prompt can only be dismissed for the current page.
+    }
+  };
 
   const saveVisitorName = (event) => {
     event.preventDefault();
@@ -107,8 +126,8 @@ const Hero = () => {
         <div className="hero-content reveal-stagger">
           <div className="hero-message">
             <p className="hero-kicker">FULL-STACK AI ENGINEERING · CHENNAI, INDIA</p>
-            <h1 id="hero-title">I build Intelligent systems for <span>work that moves.</span></h1>
-            <p className="lead">Agentic workflows, MCP tooling, and reliable backend systems — automating the repeatable parts of complex operations, with a human in the loop where it counts</p>
+            <h1 id="hero-title">I build intelligent systems for <span>work that moves.</span></h1>
+            <p className="lead">Agentic workflows, MCP tooling, and reliable backend systems — automating the repeatable parts of complex operations, with a human in the loop where it counts.</p>
             <div className="hero-actions">
               <a className="split-button" href="#projects">
                 <span className="button-copy"><span>View selected work</span><span aria-hidden="true">View selected work</span></span>
@@ -119,15 +138,15 @@ const Hero = () => {
           </div>
 
           <aside className="hero-facts" aria-label="Availability, focus, and tools">
-            <article><p>Availability</p><strong>Open to side projects and technical consultations. Not looking for full-time roles at this time.</strong></article>
+            <article><p>Availability</p><strong>Open to side projects and technical consultations. Currently looking for full-time roles.</strong></article>
             <article><p>Focus</p><strong>Agentic AI systems, MCP tooling, robust backend development, and LLM fine-tuning.</strong></article>
-            <article><p>Tools</p><strong>Python, JavaScript, SQL, Pydantic AI, LangChain, LangGraph, FastMCP, FastAPI, RAG, Databricks, and AWS.</strong></article>
+            <article><p>Tools</p><strong>Python, JavaScript, SQL, Pydantic AI, LangChain, LangGraph, Strands, FastMCP, FastAPI, RAG, Databricks, Amazon Bedrock, and AWS.</strong></article>
           </aside>
 
         </div>
       </div>
 
-      <dialog className="visitor-dialog" ref={dialogRef} tabIndex="-1" aria-labelledby="visitor-dialog-title" onClose={() => setIsDialogOpen(false)}>
+      <dialog className="visitor-dialog" ref={dialogRef} tabIndex="-1" aria-labelledby="visitor-dialog-title" onClose={handleDialogClose}>
         <motion.div
           initial={false}
           animate={isDialogOpen ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.95 }}

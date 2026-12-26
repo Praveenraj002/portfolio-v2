@@ -4,6 +4,7 @@ import Reveal from "../components/Reveal";
 import Icon from "../components/Icon";
 
 const projects = [
+  { projectName: "Migration Factory", projectDescription: "An agentic harness that maps legacy code into test-driven JSON, breaks modules into stories, plans each one and delivers review-ready pull requests, cutting development time by about 80%.", techStacks: ["Agentic AI", "Strands", "Amazon Bedrock", "Python"], year: "2026", projectType: "Company", role: "AI Engineer", private: true },
   { projectName: "Claude Code Review Service", projectDescription: "An AI service using the Claude Agent SDK to analyse code quality and security, identify issues, and return actionable feedback—reducing review time by 70%.", techStacks: ["Agentic AI", "Claude Agent SDK", "Azure DevOps", "Python"], year: "2026", projectType: "Company", role: "AI Engineer", private: true },
   { projectName: "Replication Pipeline Agent", projectDescription: "An MCP-driven agent that discovers compatible source-target connections through chat and creates end-to-end data replication pipelines.", techStacks: ["Agentic AI", "FastMCP", "Pydantic AI", "Python"], year: "2026", projectType: "Company", role: "Technical Lead", private: true },
   { projectName: "Rules Creation Agent", projectDescription: "A conversational system for creating, validating, and managing data-quality rules directly against enterprise data.", techStacks: ["Agentic AI", "FastMCP", "Pydantic AI", "RAG"], year: "2026", projectType: "Company", role: "AI Engineer", private: true },
@@ -69,7 +70,7 @@ const ProjectsSection = () => {
                 transition={{ duration: shouldReduceMotion ? 0 : 0.3, ease: "easeInOut" }}
                 style={{ overflow: "hidden" }}
                 aria-hidden={!showAll}
-                inert={!showAll ? "" : undefined}
+                inert={!showAll}
               >
                 {additionalProjects.map((project, index) => (
                   <ProjectRow

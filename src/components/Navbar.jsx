@@ -60,7 +60,7 @@ const Navbar = () => {
               <Icon name={theme === "light" ? "dark_mode" : "light_mode"} />
             </button>
         </div>
-        <nav id="mobile-nav" className={"nav-mobile " + (isOpen ? "open" : "")} aria-label="Mobile navigation" aria-hidden={!isOpen} inert={!isOpen ? "" : undefined}>
+        <nav id="mobile-nav" className={"nav-mobile " + (isOpen ? "open" : "")} aria-label="Mobile navigation" aria-hidden={!isOpen} inert={!isOpen}>
           {links.map(([label, href]) => <a key={href} href={href} onClick={closeMenu}>{label}</a>)}
           <a href={ResumePdf} target="_blank" rel="noreferrer" onClick={closeMenu}>Resume</a>
         </nav>

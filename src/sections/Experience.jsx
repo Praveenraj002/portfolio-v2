@@ -52,6 +52,11 @@ const Experience = () => {
             </div>
             <ul className="experience-points">
               <li>
+                Built the agentic components of a legacy-to-SaaS migration
+                platform end to end, generating React, C++ and C# changes that
+                engineers review and approve in a workbench UI.
+              </li>
+              <li>
                 Designed agentic AI systems with MCP tools integrated into
                 enterprise data platforms to automate complex data engineering
                 and quality operations.
