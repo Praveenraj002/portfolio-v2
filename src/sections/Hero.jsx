@@ -120,7 +120,7 @@ const Hero = () => {
         <div className="hero-message">
           <p className="hero-kicker">FULL-STACK AI ENGINEERING · CHENNAI, INDIA</p>
           <h1 id="hero-title">I build intelligent systems for work that moves.</h1>
-          <p className="lead">Agentic workflows, MCP tooling, and reliable backend systems — automating the repeatable parts of complex operations, with a human in the loop where it counts.</p>
+          <p className="lead">Agentic workflows, MCP tooling, and reliable backend systems that automate the repeatable parts of complex operations, with a human in the loop where it counts.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#projects">View selected work <Icon name="arrow_forward" /></a>
             <a className="button button-secondary" href="#contact">Say Hello <Icon name="north_east" /></a>
