@@ -4,9 +4,8 @@ import AwsCertification from "../assets/Images/aws-certified.png";
 const About = () => {
   return (
     <section className="section about" id="about">
-      <Reveal className="section-inner split reveal-stagger">
-        <div>
-          <p className="eyebrow">03 / Profile</p>
+      <Reveal className="section-inner">
+        <div className="section-title">
           <h2>About me</h2>
         </div>
         <div className="about-body">

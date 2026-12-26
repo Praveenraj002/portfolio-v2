@@ -161,8 +161,8 @@ const Hero = () => {
             required
           />
           <div className="visitor-dialog-actions">
-            <button type="button" className="visitor-skip" onClick={closeNameDialog}>Skip</button>
-            <button type="submit" className="visitor-save">Continue <Icon name="arrow_forward" /></button>
+            <button type="button" className="button button-secondary" onClick={closeNameDialog}>Skip</button>
+            <button type="submit" className="button button-primary">Continue <Icon name="arrow_forward" /></button>
           </div>
         </form>
         </motion.div>

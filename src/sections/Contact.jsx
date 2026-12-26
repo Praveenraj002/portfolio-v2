@@ -4,12 +4,10 @@ import Icon from "../components/Icon";
 const Contact = () => (
   <section className="contact" id="contact">
     <Reveal className="contact-inner reveal-stagger">
-      <p className="eyebrow">04 / Contact</p>
       <div className="contact-prompt">
         <h2>Have a system worth simplifying?</h2>
-        <a className="split-button" href="mailto:praveenrajslbusiness@gmail.com">
-          <span className="button-copy"><span>Start a project</span><span aria-hidden="true">Start a project</span></span>
-          <Icon className="button-arrow" name="arrow_forward" />
+        <a className="button button-primary" href="mailto:praveenrajslbusiness@gmail.com">
+          Start a project <Icon name="arrow_forward" />
         </a>
       </div>
       <div className="contact-details">

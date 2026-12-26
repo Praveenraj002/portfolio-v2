@@ -7,11 +7,8 @@ const Experience = () => {
   return (
     <section className="section experience" id="experience">
       <div className="section-inner">
-        <Reveal className="experience-header">
-          <div>
-            <p className="eyebrow">02 / Career</p>
-            <h2>Experience</h2>
-          </div>
+        <Reveal className="section-title">
+          <h2>Experience</h2>
           <p>
             Three roles focused on agentic systems, data platforms, and shipping
             reliable AI workflows end-to-end.
