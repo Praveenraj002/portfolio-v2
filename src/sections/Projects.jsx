@@ -85,7 +85,7 @@ const ProjectsSection = () => {
           <p className="project-count">Showing {visibleProjectCount} of {projects.length} projects</p>
           {projects.length > INITIAL_PROJECT_COUNT && (
             <button
-              className="projects-toggle"
+              className="button projects-toggle"
               type="button"
               aria-expanded={showAll}
               aria-controls="project-list"

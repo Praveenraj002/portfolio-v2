@@ -314,6 +314,7 @@ a, button, input, textarea { transition: color var(--transition), background-col
 .contact-details { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-5); margin-top: var(--space-6); }
 .contact-details > div { min-width: 0; }
 .contact-details > div > p { margin-bottom: var(--space-2); font-size: var(--text-small); font-weight: var(--weight-strong); }
+.nav-links > a, .contact-details a { min-width: 44px; justify-content: center; }
 .contact-details a { min-height: 44px; display: inline-flex; align-items: center; max-width: 100%; color: var(--text-secondary); font-size: var(--text-small); overflow-wrap: anywhere; }
 .contact-details a:hover { color: var(--accent); }
 .contact-socials span { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2) var(--space-3); }

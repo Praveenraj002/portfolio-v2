@@ -56,7 +56,7 @@ const Navbar = () => {
             <button className="theme-toggle" type="button" aria-label={`Switch to ${nextTheme} mode`} title={`Switch to ${nextTheme} mode`} onClick={toggleTheme}>
               <Icon name={theme === "light" ? "dark_mode" : "light_mode"} />
             </button>
-            <a className="button button-primary nav-cta" href="#contact">Say hello</a>
+            <a className="button button-primary nav-cta" href="#contact" onClick={closeMenu}>Say hello</a>
             <button className={"nav-toggle " + (isOpen ? "open" : "")} type="button" aria-label="Toggle navigation menu" aria-expanded={isOpen} aria-controls="mobile-nav" onClick={() => setIsOpen((open) => !open)}><span /><span /><span /></button>
           </div>
         </div>
