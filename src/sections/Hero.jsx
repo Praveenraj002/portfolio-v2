@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import Reveal from "../components/Reveal";
 import Icon from "../components/Icon";
+import HeroBlocks from "../components/HeroBlocks";
+import AwsCertifiedLogo from "../assets/Images/aws-certified-wordmark.png";
 
 const VISITOR_NAME_KEY = "portfolio-visitor-name";
 const NAME_PROMPT_DISMISSED_KEY = "portfolio-name-prompt-dismissed";
@@ -100,40 +102,45 @@ const Hero = () => {
   return (
     <Reveal as="section" className="hero" id="home" aria-labelledby="hero-title">
       <div className="hero-inner">
-        <div className="hero-greeting">
-          <Icon className="greeting-icon" name={greeting.icon} />
-          <p className="greeting-title">
-            {greeting.title}{visitorName ? `, ${visitorName}` : ","}
-          </p>
-          <button
-            className="greeting-name-button"
-            type="button"
-            aria-label={visitorName ? "Change your name" : "Add your name"}
-            title={visitorName ? "Change your name" : "Add your name"}
-            onClick={openNameDialog}
-          >
-            <Icon name="arrow_forward" />
-          </button>
-          <p className="greeting-welcome">{greeting.message}</p>
+        <div className="hero-top">
+          <div className="hero-text">
+            <div className="hero-greeting">
+              <Icon className="greeting-icon" name={greeting.icon} />
+              <p className="greeting-title">
+                {greeting.title}{visitorName ? `, ${visitorName}` : ","}
+              </p>
+              <button
+                className="greeting-name-button"
+                type="button"
+                aria-label={visitorName ? "Change your name" : "Add your name"}
+                title={visitorName ? "Change your name" : "Add your name"}
+                onClick={openNameDialog}
+              >
+                <Icon name="arrow_forward" />
+              </button>
+              <p className="greeting-welcome">{greeting.message}</p>
+            </div>
+
+            <div className="hero-message">
+              <a className="hero-cert" href="#certification">
+                <img className="aws-logo" src={AwsCertifiedLogo} alt="AWS Certified" width="619" height="96" />
+              </a>
+              <h1 id="hero-title">I build intelligent systems for work <span className="sketch-underline">that moves.</span></h1>
+              <p className="lead">Agentic workflows, MCP tooling, and reliable backend systems that automate the repeatable parts of complex operations, with a human in the loop where it counts.</p>
+              <div className="hero-actions">
+                <a className="button button-primary" href="#projects">View selected work <Icon name="arrow_forward" /></a>
+                <a className="button button-secondary" href="#contact">Say Hello <Icon name="north_east" /></a>
+              </div>
+            </div>
+
+          </div>
+          <HeroBlocks />
         </div>
 
-        <div className="hero-message">
-          <p className="hero-kicker">FULL-STACK AI ENGINEERING · CHENNAI, INDIA</p>
-          <h1 id="hero-title">I build intelligent systems for work that moves.</h1>
-          <p className="lead">Agentic workflows, MCP tooling, and reliable backend systems that automate the repeatable parts of complex operations, with a human in the loop where it counts.</p>
-          <div className="hero-actions">
-            <a className="button button-primary" href="#projects">View selected work <Icon name="arrow_forward" /></a>
-            <a className="button button-secondary" href="#contact">Say Hello <Icon name="north_east" /></a>
-          </div>
-        </div>
-
-        <aside className="hero-window" aria-label="Availability, focus, and tools">
-          <div className="hero-window-bar" aria-hidden="true"><i /><i /><i /></div>
-          <div className="hero-facts">
-            <article><p>Availability</p><strong>Open to side projects and technical consultations. Currently looking for full-time roles.</strong></article>
-            <article><p>Focus</p><strong>Agentic AI systems, MCP tooling, robust backend development, and LLM fine-tuning.</strong></article>
-            <article><p>Tools</p><strong>Python, JavaScript, SQL, Pydantic AI, LangChain, LangGraph, Strands, FastMCP, FastAPI, RAG, Databricks, Amazon Bedrock, and AWS.</strong></article>
-          </div>
+        <aside className="hero-facts" aria-label="Availability, focus, and tools">
+          <article><p>Availability</p><span>Open to side projects and technical consultations. Currently looking for full-time roles.</span></article>
+          <article><p>Focus</p><span>Agentic AI systems, MCP tooling, robust backend development, and LLM fine-tuning.</span></article>
+          <article><p>Tools</p><span>Python, JavaScript, SQL, Pydantic AI, LangChain, LangGraph, Strands, FastMCP, FastAPI, RAG, Databricks, Amazon Bedrock, and AWS.</span></article>
         </aside>
       </div>
 

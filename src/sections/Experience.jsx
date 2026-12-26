@@ -1,4 +1,4 @@
-import ZebLogo from "../assets/Images/zeb.png";
+import ZebLogo from "../assets/Images/zeb-mark.svg";
 import AvasoftLogo from "../assets/Images/ava-gemini.png";
 import ConcreateLogo from "../assets/Images/concreate.png";
 import Reveal from "../components/Reveal";
@@ -27,20 +27,18 @@ const Experience = () => {
                 >
                   <img src={ZebLogo} alt="zeb logo" />
                 </a>
-                <div>
-                  <h3>
-                    <a
-                      href="https://zeb.co/"
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      zeb
-                    </a>
-                  </h3>
-                  <p className="experience-role">
-                    Software Engineer · AI Platform Engineering
-                  </p>
-                </div>
+                <h3>
+                  <a
+                    href="https://zeb.co/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    zeb
+                  </a>
+                </h3>
+                <p className="experience-role">
+                  Software Engineer · AI Platform Engineering
+                </p>
               </div>
               <div className="experience-meta">
                 <p>Chennai, TN</p>
@@ -91,20 +89,18 @@ const Experience = () => {
                 >
                   <img src={AvasoftLogo} alt="Avasoft logo" />
                 </a>
-                <div>
-                  <h3>
-                    <a
-                      href="https://www.avasoft.com/"
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      Avasoft
-                    </a>
-                  </h3>
-                  <p className="experience-role">
-                    Software Engineer · AI/ML Team
-                  </p>
-                </div>
+                <h3>
+                  <a
+                    href="https://www.avasoft.com/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Avasoft
+                  </a>
+                </h3>
+                <p className="experience-role">
+                  Software Engineer · AI/ML Team
+                </p>
               </div>
               <div className="experience-meta">
                 <p>Chennai, TN</p>
@@ -146,20 +142,18 @@ const Experience = () => {
                 >
                   <img src={ConcreateLogo} alt="Concreate logo" />
                 </a>
-                <div>
-                  <h3>
-                    <a
-                      href="https://www.concreate.in/"
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      Concreate
-                    </a>
-                  </h3>
-                  <p className="experience-role">
-                    Web Developer · Internship
-                  </p>
-                </div>
+                <h3>
+                  <a
+                    href="https://www.concreate.in/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Concreate
+                  </a>
+                </h3>
+                <p className="experience-role">
+                  Web Developer · Internship
+                </p>
               </div>
               <div className="experience-meta">
                 <p>Chennai, TN</p>

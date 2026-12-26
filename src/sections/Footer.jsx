@@ -23,10 +23,26 @@ const Footer = () => {
   return (
     <footer className="footer" id="footer">
       <div className="footer-inner">
-        <p className="footer-name">©{currentYear}<br />Praveen Raj Sankar</p>
-
-        <p className="footer-location"><i aria-hidden="true" /> Chennai, IN</p>
-        <time className="footer-time" dateTime={now.toISOString()}>{formatChennaiTime(now)} IST</time>
+        <div className="footer-about">
+          <p className="footer-name">Praveen Raj Sankar</p>
+          <p>©{currentYear}</p>
+          <p className="footer-location">Chennai, IN</p>
+          <time className="footer-time" dateTime={now.toISOString()}>{formatChennaiTime(now)} IST</time>
+        </div>
+        <nav className="footer-column" aria-label="Footer">
+          <p>Explore</p>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div className="footer-column">
+          <p>Elsewhere</p>
+          <a href="https://www.linkedin.com/in/praveenraj002/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/Praveenraj002" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://x.com/rajpraveen002" target="_blank" rel="noreferrer">X</a>
+          <a href="https://www.instagram.com/praveenraj.webdev/" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
       </div>
     </footer>
   );

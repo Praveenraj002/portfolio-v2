@@ -3,7 +3,7 @@ import ResumePdf from "../assets/Resume/praveenraj-resume.pdf";
 import BrandLogo from "../assets/Images/Pr-logo.png";
 import Icon from "./Icon";
 
-const links = [["Home", "#top"], ["Projects", "#projects"], ["Experience", "#experience"], ["About", "#about"], ["Contact", "#contact"]];
+const links = [["Projects", "#projects"], ["Experience", "#experience"], ["About", "#about"]];
 
 const getInitialTheme = () => {
   try {
@@ -45,23 +45,24 @@ const Navbar = () => {
     <header className={`nav${isScrolled ? " scrolled" : ""}`}>
       <div className="nav-shell">
         <div className="nav-inner">
+          <nav className="nav-links" aria-label="Primary navigation">
+            {links.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
+          </nav>
           <a className="nav-logo" href="#top" aria-label="Praveen Raj home">
             <img src={BrandLogo} alt="" />
           </a>
-          <nav className="nav-links" aria-label="Primary navigation">
-            {links.map(([label, href]) => <a key={href} href={href}>{label}</a>)}
-            <a href={ResumePdf} target="_blank" rel="noreferrer">Resume</a>
-          </nav>
           <div className="nav-actions">
             <button className="theme-toggle" type="button" aria-label={`Switch to ${nextTheme} mode`} title={`Switch to ${nextTheme} mode`} onClick={toggleTheme}>
               <Icon name={theme === "light" ? "dark_mode" : "light_mode"} />
             </button>
+            <a className="nav-resume" href={ResumePdf} target="_blank" rel="noreferrer">Resume</a>
             <a className="button button-primary nav-cta" href="#contact" onClick={closeMenu}>Say hello</a>
             <button className={"nav-toggle " + (isOpen ? "open" : "")} type="button" aria-label="Toggle navigation menu" aria-expanded={isOpen} aria-controls="mobile-nav" onClick={() => setIsOpen((open) => !open)}><span /><span /><span /></button>
           </div>
         </div>
         <nav id="mobile-nav" className={"nav-mobile " + (isOpen ? "open" : "")} aria-label="Mobile navigation" aria-hidden={!isOpen} inert={!isOpen}>
           {links.map(([label, href]) => <a key={href} href={href} onClick={closeMenu}>{label}</a>)}
+          <a href="#contact" onClick={closeMenu}>Contact</a>
           <a href={ResumePdf} target="_blank" rel="noreferrer" onClick={closeMenu}>Resume</a>
         </nav>
       </div>

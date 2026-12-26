@@ -1,5 +1,6 @@
 import Navbar from "./components/Navbar";
 import Hero from "./sections/Hero";
+import Stats from "./sections/Stats";
 import Competencies from "./sections/Competencies";
 import ProjectsSection from "./sections/Projects";
 import Experience from "./sections/Experience";
@@ -16,6 +17,7 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <Stats />
         <Competencies />
         <ProjectsSection />
         <Experience />

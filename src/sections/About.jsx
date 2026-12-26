@@ -1,5 +1,6 @@
 import Reveal from "../components/Reveal";
-import AwsCertification from "../assets/Images/aws-certified.png";
+import ToolRing from "../components/ToolRing";
+import AwsCertifiedLogo from "../assets/Images/aws-certified-wordmark.png";
 
 const About = () => {
   return (
@@ -9,15 +10,20 @@ const About = () => {
           <h2>About me</h2>
         </div>
         <div className="about-body">
-          <p>
-            My name is Praveen Raj Sankar. I&apos;m a software engineer who builds things that think. My focus sits at the intersection of AI systems, backend infrastructure, and the kind of engineering that makes complex operations feel effortless to the people using them.
-          </p>
-          <p>
-            Beyond my full-time work, I build focused systems that help people
-            run their studios, document their thinking, and stay consistent as
-            they grow. I care about readable code, humane timelines, and making
-            complex software feel quieter.
-          </p>
+          <div className="about-intro">
+            <ToolRing />
+            <div className="about-text">
+              <p>
+                My name is Praveen Raj Sankar. I&apos;m a software engineer who builds things that think. My focus sits at the intersection of AI systems, backend infrastructure, and the kind of engineering that makes complex operations feel effortless to the people using them.
+              </p>
+              <p>
+                Beyond my full-time work, I build focused systems that help people
+                run their studios, document their thinking, and stay consistent as
+                they grow. I care about readable code, humane timelines, and making
+                complex software feel quieter.
+              </p>
+            </div>
+          </div>
           <div className="about-meta">
             <div>
               <p className="meta-label">Based in</p>
@@ -32,14 +38,11 @@ const About = () => {
               <p>Finance, photography, and reading</p>
             </div>
           </div>
-          <div className="certification-card">
+          <div className="certification-card" id="certification">
+            <img className="aws-logo" src={AwsCertifiedLogo} alt="AWS Certified" width="619" height="96" />
             <div className="certification-copy">
-              <p className="meta-label">Certifications</p>
               <h3>AWS Generative AI Developer - Professional</h3>
-              <p>2026</p>
-            </div>
-            <div className="certification-art">
-              <img src={AwsCertification} alt="AWS Certified badge" />
+              <p>Certification · Amazon Web Services · 2026</p>
             </div>
           </div>
         </div>
