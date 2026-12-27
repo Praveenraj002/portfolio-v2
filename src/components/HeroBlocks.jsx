@@ -4,7 +4,7 @@ const COS30 = Math.cos(Math.PI / 6);
 // Isometric projection: x runs down-right, y down-left, z up.
 const point = (x, y, z) => `${((x - y) * COS30 * SCALE).toFixed(1)},${(((x + y) / 2 - z) * SCALE).toFixed(1)}`;
 
-const Block = ({ at: [x, y, z], size: [w, d, h], tone = "plain" }) => {
+export const Block = ({ at: [x, y, z], size: [w, d, h], tone = "plain" }) => {
   const x2 = x + w;
   const y2 = y + d;
   const z2 = z + h;

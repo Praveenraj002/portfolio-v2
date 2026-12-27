@@ -1,5 +1,6 @@
 import Reveal from "../components/Reveal";
 import ToolRing from "../components/ToolRing";
+import RingScene from "../components/RingScene";
 import AwsCertifiedLogo from "../assets/Images/aws-certified-wordmark.png";
 
 const About = () => {
@@ -11,7 +12,10 @@ const About = () => {
         </div>
         <div className="about-body">
           <div className="about-intro">
-            <ToolRing />
+            <div className="tool-stage">
+              <RingScene />
+              <ToolRing />
+            </div>
             <div className="about-text">
               <p>
                 My name is Praveen Raj Sankar. I&apos;m a software engineer who builds things that think. My focus sits at the intersection of AI systems, backend infrastructure, and the kind of engineering that makes complex operations feel effortless to the people using them.

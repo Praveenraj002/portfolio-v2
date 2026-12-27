@@ -1,3 +1,4 @@
+import SectionDoodles from "../components/SectionDoodles";
 const competencies = [
   ["Agent Construction & Agent SDLC", "Designing, building, testing and shipping agents across their lifecycle."],
   ["Application System Design", "Shaping services, APIs and data flows that stay maintainable as they grow."],
@@ -16,6 +17,7 @@ const competencies = [
 const Competencies = () => (
   <section className="competencies section" aria-labelledby="competencies-title">
     <div className="section-title">
+      <SectionDoodles scene="competencies" />
       <h2 id="competencies-title">Competencies</h2>
     </div>
     <ul className="chip-list">

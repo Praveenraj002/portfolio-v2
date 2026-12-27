@@ -2,12 +2,14 @@ import ZebLogo from "../assets/Images/zeb-mark.svg";
 import AvasoftLogo from "../assets/Images/ava-gemini.png";
 import ConcreateLogo from "../assets/Images/concreate.png";
 import Reveal from "../components/Reveal";
+import SectionDoodles from "../components/SectionDoodles";
 
 const Experience = () => {
   return (
     <section className="section experience" id="experience">
       <div className="section-inner">
         <Reveal className="section-title">
+          <SectionDoodles scene="experience" />
           <h2>Experience</h2>
           <p>
             Three roles focused on agentic systems, data platforms, and shipping
@@ -157,7 +159,7 @@ const Experience = () => {
               </div>
               <div className="experience-meta">
                 <p>Chennai, TN</p>
-                <p>Sep 2023 - Sep 2023</p>
+                <p>Sep 2023</p>
               </div>
             </div>
             <ul className="experience-points">

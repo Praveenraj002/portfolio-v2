@@ -129,7 +129,7 @@ const Hero = () => {
               <p className="lead">Agentic workflows, MCP tooling, and reliable backend systems that automate the repeatable parts of complex operations, with a human in the loop where it counts.</p>
               <div className="hero-actions">
                 <a className="button button-primary" href="#projects">View selected work <Icon name="arrow_forward" /></a>
-                <a className="button button-secondary" href="#contact">Say Hello <Icon name="north_east" /></a>
+                <a className="button button-secondary" href="#contact">Say hello <Icon name="north_east" /></a>
               </div>
             </div>
 
@@ -154,7 +154,6 @@ const Hero = () => {
           }}
         >
         <form method="dialog" onSubmit={saveVisitorName}>
-          <p className="eyebrow">A quick hello</p>
           <h2 id="visitor-dialog-title">What should I call you?</h2>
           <p className="visitor-dialog-copy">Add your name to personalize your greeting.</p>
           <label htmlFor="visitor-name">Your name</label>

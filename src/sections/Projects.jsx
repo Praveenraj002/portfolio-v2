@@ -2,6 +2,7 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { useState } from "react";
 import Reveal from "../components/Reveal";
 import Icon from "../components/Icon";
+import SectionDoodles from "../components/SectionDoodles";
 
 const projects = [
   { projectName: "Migration Factory", projectDescription: "An agentic harness that maps legacy code into test-driven JSON, breaks modules into stories, plans each one and delivers review-ready pull requests, cutting development time by about 80%.", techStacks: ["Agentic AI", "Strands", "Amazon Bedrock", "Python"], year: "2026", projectType: "Company", role: "AI Engineer", private: true },
@@ -53,6 +54,7 @@ const ProjectsSection = () => {
     <section className="section projects" id="projects">
       <div className="section-inner">
         <Reveal className="section-title">
+          <SectionDoodles scene="projects" />
           <h2>Selected work</h2>
           <p>Production systems across agentic AI, enterprise data, and full-stack products.</p>
         </Reveal>

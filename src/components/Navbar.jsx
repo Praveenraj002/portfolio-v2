@@ -22,6 +22,19 @@ const Navbar = () => {
   const [theme, setTheme] = useState(getInitialTheme);
   const closeMenu = () => setIsOpen(false);
 
+  // The open menu also closes on Escape or a tap outside the header.
+  useEffect(() => {
+    if (!isOpen) return;
+    const closeOnEscape = (event) => { if (event.key === "Escape") setIsOpen(false); };
+    const closeOnOutside = (event) => { if (!event.target.closest("header.nav")) setIsOpen(false); };
+    document.addEventListener("keydown", closeOnEscape);
+    document.addEventListener("pointerdown", closeOnOutside);
+    return () => {
+      document.removeEventListener("keydown", closeOnEscape);
+      document.removeEventListener("pointerdown", closeOnOutside);
+    };
+  }, [isOpen]);
+
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
     try {
