@@ -209,7 +209,16 @@ a, button, input, textarea { transition: color var(--transition), background-col
 .block .face-top, .block .face-left { fill: var(--block-fill); }
 .block .face-right { fill: var(--block-line); }
 .block-accent .face-top, .block-accent .face-left, .orb { fill: var(--block-blue); }
-.brace { fill: none; stroke: var(--block-blue); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.flow-line, .flow-ink, .flow-check { fill: none; stroke: var(--block-line); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.flow-line { stroke-dasharray: 4 11; }
+.flow-head { fill: var(--block-line); }
+.flow-shape { fill: var(--block-fill); stroke: var(--block-line); stroke-width: 5; stroke-linejoin: round; }
+.flow-blue, .flow-dot { fill: var(--block-blue); }
+.flow-eye { fill: #ffffff; }
+.flow-check { stroke: #ffffff; stroke-width: 7; }
+.flow-dot { stroke: var(--block-line); stroke-width: 4; }
+.flow-label { fill: var(--text); font-size: 22px; font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { .flow-dot { display: none; } }
 .float { animation: float 6s ease-in-out infinite alternate; }
 .float-late { animation-delay: -2s; }
 .float-later { animation-delay: -4s; }

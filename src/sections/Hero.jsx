@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import Reveal from "../components/Reveal";
 import Icon from "../components/Icon";
-import HeroBlocks from "../components/HeroBlocks";
+import AgentFlow from "../components/AgentFlow";
 import AwsCertifiedLogo from "../assets/Images/aws-certified-wordmark.png";
 
 const VISITOR_NAME_KEY = "portfolio-visitor-name";
@@ -134,7 +134,7 @@ const Hero = () => {
             </div>
 
           </div>
-          <HeroBlocks />
+          <AgentFlow />
         </div>
 
         <aside className="hero-facts" aria-label="Availability, focus, and tools">
